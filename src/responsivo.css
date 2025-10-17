@@ -1,0 +1,50 @@
+@media (max-width:425px){
+  body{
+    background-image: url(../src/imagens/bg-mobile.svg);
+   padding: 20px;
+  }
+  .cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+   
+  }
+
+  section.conteudo img{
+    width: 420px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+  }
+  .imagem-quadro{
+    margin-right: 25px;
+  }
+   .botao{
+    text-align: center;
+   }
+
+  .titulo{
+    text-align: center;
+    font-size: 12px;
+  }
+
+
+
+  footer.footer{
+margin-top: 40px;
+
+display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
